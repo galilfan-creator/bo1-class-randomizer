@@ -86,3 +86,128 @@ The randomizer respects all BO1 attachment rules:
 
 2. **Run the script:**
 python bo1-class-randomizer.py
+
+3. **Follow on-screen commands**
+
+
+Command Action
+[Enter] - Generate a new random class
+f - Open Filter menu (AR/SMG/LMG/Sniper/Shotgun/All)
+b - Open Blacklist menu (Simple or Advanced mode)
+a - Open Force Attachments menu with options
+d - Open DLC Toggle menu
+s - Show Stat Tracker
+
+
+
+Advanced Blacklist Commands:
+
+b - Open blacklist menu
+b m - Toggle between Simple and Advanced mode
+b [number] - Edit a specific category
+
+
+Advanced categories you can blacklist:
+
+· Maps
+· Scorestreaks
+· Primary Weapons
+· Secondary Weapons
+· Perk 1, 2, and 3
+· Lethals, Tacticals, Equipment
+· Camos, Face Paints, Emblems
+· Reticles, Reticle Colors, Lens Colors
+
+
+
+ Example Output:
+
+```
+==================================================
+ BO1 CLASS RANDOMIZER
+==================================================
+Filter: All Weapons (31)
+Force Attachments: OFF
+Blacklist Mode: SIMPLE (0 items)
+DLC Enabled: First Strike, Escalation, Annihilation
+==================================================
+
+   MAP: Firing Range
+
+   PRIMARY: AK-47
+   Attachments: Extended Mag, Grenade Launcher
+
+   SECONDARY: Python
+   Attachments: Snub Nose
+
+   PERKS
+   Perk 1: Ghost
+   Perk 2: Warlord
+   Perk 3: Ninja
+
+   SCORESTREAKS
+   1. Blackbird
+   2. Napalm Strike
+   3. Dogs
+
+   EQUIPMENT
+   Lethal: Semtex
+   Tactical: Flashbang
+   Equipment: Claymore
+
+   COSMETICS
+   Camo: Red
+   Face Paint: Reaper
+   Emblem: Dragon
+   Clan Tag: X7K9
+   Reticle: Skull
+   Reticle Color: Purple
+   Lens Color: Blue
+
+==================================================
+Warlord: Yes
+Optic: No
+==================================================
+
+
+📜 License
+
+This project is licensed under the MIT License – see the LICENSE file for details.
+
+---
+
+🤝 Contributing
+
+Found a bug? Have a feature request? Want to contribute?
+
+1. Fork the repository
+2. Create your feature branch (git checkout -b feature/amazing-feature)
+3. Commit your changes (git commit -m 'Add some amazing feature')
+4. Push to the branch (git push origin feature/amazing-feature)
+5. Open a Pull Request
+
+---
+
+🙏 Credits
+
+· Developer: galilfan-creator
+· Data Compilation: Based on extensive research of Call of Duty: Black Ops 1
+· Special Thanks: The BO1 community for keeping the game alive
+
+---
+
+⭐ Support the Project
+
+If you find this useful:
+
+·  Star the repository on GitHub
+·  Report issues you find
+·  Suggest new features
+·  Share it with other BO1 players
+
+---
+
+Made with ❤️ for the BO1 Community
+
+https://img.shields.io/badge/GitHub-View%20on%20GitHub-blue?logo=github
+
