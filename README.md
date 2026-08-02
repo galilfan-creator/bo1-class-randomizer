@@ -83,3 +83,6 @@ The randomizer respects all BO1 attachment rules:
    ```bash
    git clone https://github.com/galilfan-creator/bo1-class-randomizer.git
    cd bo1-class-randomizer
+
+2. **Run the script:**
+python bo1-class-randomizer.py
