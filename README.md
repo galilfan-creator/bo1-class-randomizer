@@ -1,26 +1,85 @@
-# bo1-class-randomizer
-A Python Script For Making Random Classes For Call Of Duty Black Ops 1 Multiplayer
-------------------------------------
-# BO1 Class Randomizer (by gallilfan)
+#  BO1 Class Randomizer
 
-A premium, feature-rich class randomizer for Call of Duty: Black Ops 1, built in Python.
+### A Premium, Feature-Rich Class Randomizer for Call of Duty: Black Ops 1 Multiplayer
+
+[![Version](https://img.shields.io/badge/version-2.0.0-brightgreen.svg)](https://github.com/galilfan-creator/bo1-class-randomizer)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.6+](https://img.shields.io/badge/python-3.6+-blue.svg)](https://www.python.org/downloads/)
+
+---
+
+##  Overview
+
+**BO1 Class Randomizer** is a Python script that generates completely random Create-a-Class setups for Call of Duty: Black Ops 1 Multiplayer. Every item has an equal chance to appear, and all in-game restrictions are properly enforced.
+
+Perfect for:
+- **Casual players** looking for fresh loadouts
+- **Content creators** needing random class challenges
+- **Competitive players** wanting to test their skills with random setups
+- **Anyone** who wants to experience BO1 in a new way
+
+---
 
 ##  Features
-- Randomizes a full Create-a-Class with correct attachments.
-- Includes all 31 primaries, 11 secondaries, perks, equipment, and cosmetics.
-- **Filter Mode**: Limit classes to ARs, SMGs, LMGs, Snipers, or Shotguns.
-- **Blacklist Mode**: Exclude specific weapons you don't like.
-- **Force Attachments Mode**: Ensures every weapon has at least one attachment.
-- **Stat Tracker**: Tracks how often items are used.
-- **Class Streak**: Generate multiple classes at once.
 
-##  How to Use
-1.  Make sure you have Python 3 installed.
-2.  Download the `bo1_randomizer.py` file.
-3.  Run it from your terminal: `python bo1_randomizer.py`
-4.  Follow the on-screen command's 
- 
-##  License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+###  Core Randomization
+- **All 31 Primary Weapons** with correct attachments per weapon
+- **All 11 Secondary Weapons** with correct attachments
+- **All 3 Perk Tiers** (randomized with no duplicates)
+- **All Lethals, Tacticals, and Equipment**
+- **15 Scorestreaks** (3 randomly selected per class)
+- **All 26 Maps** (14 Base + 12 DLC Maps)
 
-if you have any problems,you can notify me and it will be provided or fixed in the next release!
+###  Cosmetics
+- **15 Camos** (including Gold)
+- **22 Face Paints** (including Clean)
+- **15 Emblems**
+- **Random 4-Character Clan Tags**
+- **41 Reticles** + 6 Colors + 5 Lens Colors
+- *(All cosmetics are optional with 50% chance to appear)*
+
+###  Attachment System (Fully Restricted)
+The randomizer respects all BO1 attachment rules:
+- **Dual Wield** blocks all other attachments
+- **Optic + Underbarrel** cannot be combined
+- **Two Underbarrels** cannot be combined
+- **Two Optics/Scopes** cannot be combined
+- **G11** cannot use both scopes
+- **Weapons with no attachments** (Olympia, Launchers, Specials) respect that
+
+###  Modes & Filters
+- **Filter Mode** – Limit classes to ARs, SMGs, LMGs, Snipers, or Shotguns
+- **DLC Toggle** – Enable/disable individual DLC map packs
+- **Blacklist Mode** (Simple/Advanced) – Exclude any item from any category
+- **Force Attachments Mode** – Choose between OFF, Min 1, Exactly 1, or Exactly 2 attachments
+- **Emoji Toggle** – Turn emojis ON/OFF for cleaner text output
+
+###  Stat Tracker
+- Tracks usage of **every item** across all categories
+- Shows **top 5 most used** items per category with percentages
+- Perfect for finding trends and favorite loadouts
+- Reset stats with a single command
+
+###  Class Streak
+- Generate **multiple classes at once** (1-20)
+- All classes added to history and stats automatically
+
+###  History
+- Stores **last 10 generated classes**
+- Quick reference for previous loadouts
+
+---
+
+##  Quick Start
+
+### Prerequisites
+- **Python 3.6 or higher** installed on your system
+
+- **Pydroid 3(Latest Version) installed on your Android phone 
+
+### Installation
+
+1. **Download the script:**
+   ```bash
+   git clone https://github.com/galilfan-creator/bo1-class-randomizer.git
+   cd bo1-class-randomizer
